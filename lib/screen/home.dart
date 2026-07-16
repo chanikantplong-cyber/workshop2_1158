@@ -9,11 +9,57 @@ class Home extends StatelessWidget {
       mainAxisAlignment: MainAxisAlignment.start,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-      Image.network(
-        "https://i.pinimg.com/564x/5d/f4/18/5df418287735c4bc97bc8e4100d0a451.jpg",
-        width: 150,
-        height: 150,
-        )
+        const SizedBox(
+        height: 40,
+      ),
+      Image.asset(
+        "assets/images/1.png",
+      width: 200,
+      height: 200,
+       ),
+       const Center(
+         child: Text(
+          "ไข่กระทะ",
+          style: TextStyle(
+            fontSize: 25, 
+            fontWeight: FontWeight.bold,
+            ),
+          ),
+       ),
+      const SizedBox(
+        height: 40,
+      ),
+      Image.asset(
+        "assets/images/2.png",
+      width: 200,
+      height: 200,
+      ),
+      const Center(
+         child: Text(
+          "ชุดสลัดพร้อมเครื่องดื่ม",
+          style: TextStyle(
+            fontSize: 25, 
+            fontWeight: FontWeight.bold,
+            ),
+          ),
+       ),
+      const SizedBox(
+        height: 40,
+      ),
+      Image.asset(
+        "assets/images/3.png",
+      width: 200,
+      height: 200,
+      ),
+      const Center(
+         child: Text(
+          "สเต็ก",
+          style: TextStyle(
+            fontSize: 25, 
+            fontWeight: FontWeight.bold,
+            ),
+          ),
+       ),
      ] ,
    );
   }
